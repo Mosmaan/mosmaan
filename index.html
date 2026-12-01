@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e14">
+  <meta name="description" content="Portfolio of Mohammed Osmaan Muuse — graphic design, web design and digital marketing.">
+  <title>Mohammed Osmaan Muuse — Design Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Mohammed Osmaan Muuse home"><span class="mark">M<span>.</span></span><span class="wordmark-name">MOSMAAN<span>CREATIVE PORTFOLIO</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="status-dot"></span> GRAPHIC DESIGNER · WEB DESIGNER · CREATIVE</div>
+          <h1>Ideas made<br> <em>impossible</em><br>to ignore<span class="accent">.</span></h1>
+          <p class="hero-description">I’m Mohammed Osmaan Muuse. I create thoughtful visual identities, digital experiences and marketing designs that help ideas stand out.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↓</span></a><a class="text-link" href="#about">A little about me <span>↗</span></a></div>
+          <div class="hero-footnote"><span>BASED IN SOMALIA</span><span>AVAILABLE FOR FREELANCE PROJECTS</span></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract geometric design illustration">
+          <div class="art-grid"></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-core"><span>MM</span></div><div class="art-tag tag-top">DESIGN<br>WITH INTENT</div><div class="art-tag tag-bottom">CREATIVITY<br>MEETS CLARITY</div>
+          <span class="art-cross cross-one">+</span><span class="art-cross cross-two">+</span>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Creative disciplines"><div class="ticker-track"><span>BRAND IDENTITY</span><b>✳</b><span>GRAPHIC DESIGN</span><b>✳</b><span>WEB EXPERIENCES</span><b>✳</b><span>DIGITAL MARKETING</span><b>✳</b><span>BRAND IDENTITY</span><b>✳</b><span>GRAPHIC DESIGN</span><b>✳</b><span>WEB EXPERIENCES</span><b>✳</b><span>DIGITAL MARKETING</span><b>✳</b></div></section>
+
+      <section class="section work-section" id="work">
+        <div class="section-heading"><div><div class="eyebrow">01 / SELECTED WORK</div><h2>Designs that <em>speak.</em></h2></div><p>A selection of creative work across identity, digital and print. New projects will be added as the portfolio grows.</p></div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter active" data-filter="all">All work <span>06</span></button>
+          <button class="filter" data-filter="branding">Branding</button>
+          <button class="filter" data-filter="digital">Digital</button>
+          <button class="filter" data-filter="print">Print</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-large" data-category="branding">
+            <div class="project-visual visual-brand"><img src="images/branding-01.jpg" alt="Brand identity design project" onerror="this.remove();this.parentElement.classList.add('is-empty')"><div class="placeholder-label"><strong>ADD YOUR DESIGN</strong><span>images/branding-01.jpg</span></div><span class="project-index">01</span></div>
+            <div class="project-meta"><div><h3>Brand Identity</h3><p>Logo design · Visual direction</p></div><span class="project-arrow">↗</span></div>
+          </article>
+          <article class="project-card" data-category="digital">
+            <div class="project-visual visual-social"><img src="images/social-campaign-01.jpg" alt="Social media campaign design" onerror="this.remove();this.parentElement.classList.add('is-empty')"><div class="placeholder-label"><strong>ADD YOUR DESIGN</strong><span>images/social-campaign-01.jpg</span></div><span class="project-index">02</span></div>
+            <div class="project-meta"><div><h3>Social Campaign</h3><p>Social media · Advertising</p></div><span class="project-arrow">↗</span></div>
+          </article>
+          <article class="project-card" data-category="print">
+            <div class="project-visual visual-poster"><img src="images/poster-01.jpg" alt="Poster and print design" onerror="this.remove();this.parentElement.classList.add('is-empty')"><div class="placeholder-label"><strong>ADD YOUR DESIGN</strong><span>images/poster-01.jpg</span></div><span class="project-index">03</span></div>
+            <div class="project-meta"><div><h3>Poster & Print</h3><p>Poster design · Print layout</p></div><span class="project-arrow">↗</span></div>
+          </article>
+          <article class="project-card project-large" data-category="digital">
+            <div class="project-visual visual-web"><img src="images/web-ui-01.jpg" alt="Website and user interface design" onerror="this.remove();this.parentElement.classList.add('is-empty')"><div class="placeholder-label"><strong>ADD YOUR DESIGN</strong><span>images/web-ui-01.jpg</span></div><span class="project-index">04</span></div>
+            <div class="project-meta"><div><h3>Web Experience</h3><p>Website design · UI concepts</p></div><span class="project-arrow">↗</span></div>
+          </article>
+          <article class="project-card" data-category="digital">
+            <div class="project-visual visual-social-two"><img src="images/social-campaign-02.jpg" alt="Digital promotional design" onerror="this.remove();this.parentElement.classList.add('is-empty')"><div class="placeholder-label"><strong>ADD YOUR DESIGN</strong><span>images/social-campaign-02.jpg</span></div><span class="project-index">05</span></div>
+            <div class="project-meta"><div><h3>Digital Promotion</h3><p>Marketing creative · Campaign</p></div><span class="project-arrow">↗</span></div>
+          </article>
+          <article class="project-card" data-category="print">
+            <div class="project-visual visual-editorial"><img src="images/print-01.jpg" alt="Brochure and editorial layout" onerror="this.remove();this.parentElement.classList.add('is-empty')"><div class="placeholder-label"><strong>ADD YOUR DESIGN</strong><span>images/print-01.jpg</span></div><span class="project-index">06</span></div>
+            <div class="project-meta"><div><h3>Editorial & Layout</h3><p>Brochure · Document design</p></div><span class="project-arrow">↗</span></div>
+          </article>
+        </div>
+        <p class="gallery-note"><span>✳</span> The gallery currently contains image slots. Replace them with your own design images to complete your portfolio.</p>
+      </section>
+
+      <section class="services-section" id="services">
+        <div class="section section-inner">
+          <div class="section-heading"><div><div class="eyebrow">02 / WHAT I DO</div><h2>Creative thinking.<br><em>Practical results.</em></h2></div><p>From the first idea to the final export, I focus on clear communication, purposeful design and polished delivery.</p></div>
+          <div class="service-grid">
+            <article class="service-card"><span class="service-no">01</span><div class="service-icon">✳</div><h3>Graphic Design</h3><p>Visuals that give your brand a recognisable voice and make your message memorable.</p><div class="service-tags">Logos / Branding / Posters / Social media</div></article>
+            <article class="service-card"><span class="service-no">02</span><div class="service-icon">⌘</div><h3>Web Design</h3><p>Clean, user-friendly website layouts designed to work beautifully across screens.</p><div class="service-tags">Website layouts / Landing pages / UI design</div></article>
+            <article class="service-card"><span class="service-no">03</span><div class="service-icon">↗</div><h3>Digital Marketing</h3><p>Consistent campaign visuals that help businesses communicate and connect online.</p><div class="service-tags">Campaigns / Ad creatives / Content visuals</div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="about-label"><div class="eyebrow">03 / THE PERSON BEHIND THE PIXELS</div><div class="about-monogram">M<span>.</span>M</div></div>
+        <div class="about-copy"><h2>Hello, I’m<br><em>Mohammed.</em></h2><p class="about-lead">A creative designer with an interest in the way good design makes ideas easier to see, understand and remember.</p><p>I work across graphic design, web design and marketing visuals. I also have experience teaching graphic design, helping learners build confidence with creative tools and visual communication.</p><div class="about-details"><div><span>FOCUS</span><strong>Design with purpose</strong></div><div><span>TOOLS</span><strong>Adobe Photoshop · Web tools</strong></div><div><span>LOCATION</span><strong>Somalia · Remote-friendly</strong></div></div><a class="text-link" href="https://github.com/Mosmaan" target="_blank" rel="noreferrer">Explore my GitHub profile <span>↗</span></a></div>
+      </section>
+
+      <section class="contact-section" id="contact"><div class="contact-inner"><div class="eyebrow">04 / HAVE A PROJECT IN MIND?</div><h2>Let's make something<br><em>worth remembering.</em></h2><p>Have a design challenge, a collaboration idea or a project to discuss? Get in touch.</p><div class="contact-actions"><a class="button button-primary" href="https://www.facebook.com/Mosmaan07" target="_blank" rel="noreferrer">Message me on Facebook <span>↗</span></a><a class="button button-outline" href="https://github.com/Mosmaan" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a></div></div><div class="contact-orbit">LET'S<br>CREATE<span>✳</span></div></section>
+    </main>
+    <footer class="site-footer"><a class="wordmark" href="#home"><span class="mark">M<span>.</span></span><span class="wordmark-name">MOSMAAN<span>CREATIVE PORTFOLIO</span></span></a><span>© <span id="year"></span> Mohammed Osmaan Muuse. All rights reserved.</span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  </div>
+</body>
+</html>
